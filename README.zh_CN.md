@@ -34,7 +34,7 @@ ShotX 已归档，不再进行功能更新。Windows 用户请使用持续维护
 | --- | --- |
 | **官网** | https://shotx.xmuli.tech/ |
 | **作品档案条目** | https://screenshot-archive.xmuli.tech/shotx/ |
-| **源码** | https://github.com/SunnyCapturer/ShotX |
+| **GitHub** | https://github.com/SunnyCapturer/ShotX |
 | **版本标签** | https://github.com/SunnyCapturer/ShotX/tags |
 
 ## 截图作品系列
