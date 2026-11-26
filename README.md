@@ -32,7 +32,7 @@ ShotX is archived and no longer receives feature updates. On Windows, use **Snip
 
 | | |
 | --- | --- |
-| **Project archive** | https://shotx.xmuli.tech/ |
+| **Website** | https://shotx.xmuli.tech/ |
 | **Archive entry** | https://screenshot-archive.xmuli.tech/shotx/ |
 | **Source** | https://github.com/SunnyCapturer/ShotX |
 | **Version tags** | https://github.com/SunnyCapturer/ShotX/tags |
