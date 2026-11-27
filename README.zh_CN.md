@@ -35,6 +35,18 @@ v1.0 是最后一个公开版本。仓库保留下来，作为一个小而完整
 - GitHub Actions 自动构建与发布
 - 代码量小，适合 Qt/C++ 入门阅读
 
+## 历史截图
+
+点击截图可查看原图。
+
+### macOS
+
+<p><a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051823.jpg"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051823.jpg" width="400" alt="macOS 截图 1"></a> <a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051067.png"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051067.png" width="400" alt="macOS 截图 2"></a></p>
+
+### Windows
+
+<p><a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250055738.png"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250055738.png" width="400" alt="Windows 截图 1"></a></p>
+
 ## 状态
 
 ShotX 已归档，不再进行功能更新。Windows 用户请使用持续维护的 **SnipArc**。

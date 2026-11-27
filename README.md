@@ -35,6 +35,18 @@ Version 1.0 was the final public release. The repository remains a compact, read
 - GitHub Actions build and release pipeline
 - Small codebase, friendly for learning Qt/C++
 
+## Historical screenshots
+
+Select a screenshot to view the original.
+
+### macOS
+
+<p><a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051823.jpg"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051823.jpg" width="400" alt="macOS screenshot 1"></a> <a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051067.png"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250051067.png" width="400" alt="macOS screenshot 2"></a></p>
+
+### Windows
+
+<p><a href="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250055738.png"><img src="https://fastly.jsdelivr.net/gh/XMuli/xmuliPic@pic/2024/202401250055738.png" width="400" alt="Windows screenshot 1"></a></p>
+
 ## Status
 
 ShotX is archived and no longer receives feature updates. On Windows, use **SnipArc** for ongoing development.
